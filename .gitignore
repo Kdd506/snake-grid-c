@@ -1,0 +1,19 @@
+# Local Visual Studio state and binaries
+.vs/
+*.user
+*.suo
+build/
+x64/
+Debug/
+Release/
+*.obj
+*.o
+*.exe
+*.ilk
+*.pdb
+*.log
+
+# Local games and temporary test data
+/scores.txt
+/replay.txt
+*.tmp
